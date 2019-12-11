@@ -7,7 +7,7 @@
         {
             "name": "$String",
             "type": "$Type",
-            "defaultValue": "$Type?"
+            "defaultValue": "$Value"
         }
     ],
     "blocks": "$AlghorithmBlock[]",
