@@ -1,9 +1,9 @@
 ```json
 // $Operation
 {
-    "id": "$Id",
+    "id": "$operationId",
     "name": "$String",
-    "arguments": [
+    "args": [
         {
             "name": "$String",
             "type": "$Type",
