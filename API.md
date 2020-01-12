@@ -1,6 +1,6 @@
 # Frontend - Backend
 
-Link to [json](https://github.com/id23cat/DMC-core/wiki/Current-JSON-format).
+Link to [json](https://github.com/id23cat/DMC-core/wiki/JSON-format).
 
 **Algorithm** - a set of basic operations grouped by a user into ising UI.
 Fields:
